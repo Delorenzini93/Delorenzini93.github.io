@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Nico — Música, código y otras cosas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #0e0e10;
+      --bg2: #16161a;
+      --fg: #e8e4dc;
+      --fg-muted: #8a857c;
+      --accent: #7ecec4;
+      --accent2: #c4a97e;
+      --rule: #2a2a2e;
+      --max: 680px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f2ec;
+        --bg2: #edeae3;
+        --fg: #1a1a1c;
+        --fg-muted: #6b6762;
+        --accent: #2a8f85;
+        --accent2: #8a6a2a;
+        --rule: #d8d4cc;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: 'DM Sans', system-ui, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 4rem 1.5rem 6rem;
+    }
+
+    /* ---- HEADER ---- */
+    header {
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 3.5rem;
+    }
+
+    .name {
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: clamp(2.4rem, 7vw, 3.8rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--fg);
+      margin-bottom: 0.9rem;
+    }
+
+    .tagline {
+      font-size: 1rem;
+      font-weight: 300;
+      color: var(--fg-muted);
+      max-width: 42ch;
+      font-style: italic;
+    }
+
+    .tagline em {
+      font-style: normal;
+      color: var(--accent);
+      font-weight: 400;
+    }
+
+    /* ---- NAV LINKS ---- */
+    nav {
+      margin-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 1.4rem;
+    }
+
+    nav a {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--fg-muted);
+      text-decoration: none;
+      text-transform: lowercase;
+      letter-spacing: 0.03em;
+      transition: color 0.15s;
+    }
+
+    nav a:hover { color: var(--accent); }
+
+    /* ---- SECTIONS ---- */
+    section {
+      margin-bottom: 3.5rem;
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--accent2);
+      text-transform: lowercase;
+      margin-bottom: 1.2rem;
+      display: block;
+    }
+
+    h2 {
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 400;
+      margin-bottom: 0.9rem;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      color: var(--fg);
+      font-weight: 300;
+      max-width: 60ch;
+      margin-bottom: 0.9rem;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    a.inline {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* ---- PROJECTS GRID ---- */
+    .projects {
+      display: grid;
+      gap: 1px;
+      border: 1px solid var(--rule);
+    }
+
+    .project {
+      padding: 1.3rem 1.5rem;
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      background: var(--bg);
+      transition: background 0.15s;
+    }
+
+    .project:last-child { border-bottom: none; }
+    .project:hover { background: var(--bg2); }
+
+    .project-info { flex: 1; }
+
+    .project-name {
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: 1.05rem;
+      display: block;
+      margin-bottom: 0.25rem;
+      color: var(--fg);
+    }
+
+    .project-desc {
+      font-size: 0.875rem;
+      font-weight: 300;
+      color: var(--fg-muted);
+      max-width: 44ch;
+      margin: 0;
+    }
+
+    .project-tag {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--fg-muted);
+      border: 1px solid var(--rule);
+      padding: 0.2rem 0.55rem;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      align-self: flex-start;
+      margin-top: 0.1rem;
+    }
+
+    /* ---- DIVIDER ---- */
+    hr {
+      border: none;
+      border-top: 1px solid var(--rule);
+      margin: 3.5rem 0;
+    }
+
+    /* ---- FOOTER ---- */
+    footer {
+      border-top: 1px solid var(--rule);
+      padding-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-name {
+      font-size: 0.8rem;
+      color: var(--fg-muted);
+      font-weight: 300;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.2rem;
+    }
+
+    .footer-links a {
+      font-size: 0.8rem;
+      color: var(--fg-muted);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .footer-links a:hover { color: var(--accent); }
+
+    /* ---- ABOUT ---- */
+    .about-block {
+      border-left: 2px solid var(--accent);
+      padding-left: 1.3rem;
+    }
+
+    @media (max-width: 480px) {
+      body { padding: 2.5rem 1.2rem 4rem; }
+      .project { flex-direction: column; }
+      .project-tag { align-self: flex-start; }
+      footer { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 class="name">Nico</h1>
+    <p class="tagline">Músico, desarrollador y creador de contenido desde <em>La Plata, Argentina.</em></p>
+    <nav>
+      <a href="#proyectos">proyectos</a>
+      <a href="#musica">música</a>
+      <a href="#youtube">youtube</a>
+      <a href="#sobre-mi">sobre mí</a>
+      <a href="https://github.com/tu-usuario" target="_blank" rel="noopener">github ↗</a>
+    </nav>
+  </header>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos">
+    <span class="section-label">desarrollo</span>
+    <h2>Proyectos</h2>
+    <p>Juegos, herramientas y experimentos que fui construyendo mientras aprendía a programar.</p>
+
+    <div class="projects" style="margin-top: 1.5rem;">
+      <div class="project">
+        <div class="project-info">
+          <span class="project-name">Dreamatorium</span>
+          <p class="project-desc">Aventura de texto en Python. El primero que terminé y subí a GitHub.</p>
+        </div>
+        <span class="project-tag">Python</span>
+      </div>
+      <div class="project">
+        <div class="project-info">
+          <span class="project-name">Stillwater</span>
+          <p class="project-desc">Juego de misterio psicológico con Pygame. Arquitectura en progreso.</p>
+        </div>
+        <span class="project-tag">Python / Pygame</span>
+      </div>
+      <div class="project">
+        <div class="project-info">
+          <span class="project-name">Interval</span>
+          <p class="project-desc">Juego terminal con estética psicológica y una entidad generada por LLM local.</p>
+        </div>
+        <span class="project-tag">Python / Ollama</span>
+      </div>
+      <div class="project">
+        <div class="project-info">
+          <span class="project-name">SIMBOLIC.EXE</span>
+          <p class="project-desc">Museo digital ficticio que preserva reliquias de una historia alternativa de internet.</p>
+        </div>
+        <span class="project-tag">Concepto / Branding</span>
+      </div>
+    </div>
+  </section>
+
+  <hr />
+
+  <!-- MÚSICA -->
+  <section id="musica">
+    <span class="section-label">música</span>
+    <h2>Las Brujas de Macbeth</h2>
+    <p>
+      Proyecto musical personal. Post Punk / Art Rock — algo entre Joy Division
+      y algo de St Vincent.
+    </p>
+    <p style="color: var(--fg-muted); font-size: 0.875rem; margin-top: 0.6rem;">
+      También toco guitarra y composición. Estudié dirección orquestal y síntesis en la UNLP.
+    </p>
+  </section>
+
+  <hr />
+
+  <!-- YOUTUBE -->
+  <section id="youtube">
+    <span class="section-label">contenido</span>
+    <h2>Canal de YouTube</h2>
+    <p>
+      Videos sobre historia del rock en español, con un estilo de documental.
+      Guitarristas subestimados, discos que el tiempo olvidó, historias que vale la pena contar.
+    </p>
+    <p style="margin-top: 0.8rem;">
+      <a class="inline" href="https://youtube.com/@tu-canal" target="_blank" rel="noopener">Ver canal ↗</a>
+    </p>
+  </section>
+
+  <hr />
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi">
+    <span class="section-label">sobre mí</span>
+    <div class="about-block">
+      <p>
+        Músico y creador de contenido que también escribe código. 
+        Dirijo un canal sobre historia del rock, grabo música bajo el nombre Las Brujas de Macbeth, 
+        y construyo proyectos de software que generalmente tienen más personalidad que utilidad práctica.
+      </p>
+      <p>
+        Me interesa construir cosas que tengan personalidad — juegos con atmósfera,
+        herramientas raras, proyectos que no encajan del todo en ninguna categoría.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <span class="footer-name">La Plata, Argentina</span>
+    <div class="footer-links">
+      <a href="mailto:nicolasdelorenzini@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/nicolas-delorenzini-b0a7a434a" target="_blank" rel="noopener">Linkedin</a>
+      <a href="https://github.com/Delorenzini93" target="_blank" rel="noopener">Github</a>
+      <a href="https://www.youtube.com/@NicoDelorenzini" target="_blank" rel="noopener">Youtube</a>
+    </div>
+  </footer>
+
+</body>
+</html>
