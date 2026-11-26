@@ -21,6 +21,7 @@ HTML y CSS. Hosted with GitHub Pages.
 
 - [YouTube](https://www.youtube.com/@NicoDelorenzini)
 - [GitHub](https://github.com/Delorenzini93)
+- [Linkedin](https://www.linkedin.com/in/nicolas-delorenzini-b0a7a434a)
 
  - - - - - - - 
 
@@ -47,3 +48,4 @@ HTML y CSS. Hosteado con GitHub Pages.
 
 - [YouTube](https://www.youtube.com/@NicoDelorenzini)
 - [GitHub](https://github.com/Delorenzini93)
+- [Linkedin](https://www.linkedin.com/in/nicolas-delorenzini-b0a7a434a)
