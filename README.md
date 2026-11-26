@@ -1,12 +1,38 @@
 # Nico Delorenzini — Portfolio
 
+Personal presentation site. Music, dev and online content from La Plata, Argentina.
+
+🌐 **[delorenzini93.github.io](https://delorenzini93.github.io)**
+
+---
+
+## Info
+
+- Dev projects (Python, games, general archive and info for the channel)
+- Music
+- YouTube channel about music analysis and rock music history
+- Personal presentation
+
+## Stack
+
+HTML y CSS. Hosted with GitHub Pages.
+
+## Links
+
+- [YouTube](https://www.youtube.com/@NicoDelorenzini)
+- [GitHub](https://github.com/Delorenzini93)
+
+ - - - - - - - 
+
+# Nico Delorenzini — Portfolio
+
 Sitio personal de presentación. Música, desarrollo y contenido desde La Plata, Argentina.
 
 🌐 **[delorenzini93.github.io](https://delorenzini93.github.io)**
 
 ---
 
-## Qué hay acá
+## Info
 
 - Proyectos de desarrollo (Python, juegos, archivos para el canal)
 - Música
