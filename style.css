@@ -299,3 +299,55 @@ footer {
 .ranking-list a:hover {
     color: var(--accent);
 }
+
+.cuadrado_criteria {
+    padding: 1.3rem 1.5rem;
+    border-bottom: 1px solid var#222222;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    background: #222222;
+    transition: background 0.15s;
+}
+
+.cuadrado_ranking {
+    padding: 1.3rem 1.5rem;
+    border-bottom: 1px solid var(--fg);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    background: var(--fg);
+    transition: background 0.15s;
+}
+
+.ranking_name {
+    font-family: 'Steelfish', sans-serif;
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.25rem;
+    color: var(--bg2);
+}
+
+.color_ranking {
+    color: var(--accent2);
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.color_disco {
+    color: #222222;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.color_disco_v {
+    color: #005454;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+a {
+    text-decoration: none;
+}
