@@ -276,3 +276,26 @@ footer {
     height: 300px;
     object-fit: cover;
 }
+
+.ranking-list {
+    font-family: 'Steelfish';
+    font-size: 2rem;;
+    list-style: none;
+    margin-top: 1.5rem;
+}
+
+.ranking-list li::before {
+    content: '\2022';
+    color: var(--accent);
+    margin-right: 0.6rem;
+}
+
+.ranking-list a {
+    color: var(--fg);
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+.ranking-list a:hover {
+    color: var(--accent);
+}
