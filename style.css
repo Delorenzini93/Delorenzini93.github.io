@@ -300,6 +300,15 @@ footer {
     color: var(--accent);
 }
 
+.presentacion_ranking {
+    padding: 0.2rem 0.2rem;
+    border-bottom: 1px solid #222222;
+    background: #005454;
+    transition: background 0.15s;
+    text-align: center;
+    margin: 0 auto;
+}
+
 .cuadrado_criteria {
     padding: 1.3rem 1.5rem;
     border-bottom: 1px solid var#222222;
@@ -350,4 +359,14 @@ footer {
 
 a {
     text-decoration: none;
+}
+
+.ranking_entry_name {
+    font-family: 'Steelfish', sans-serif;
+    font-size: 4rem;
+    display: block;
+    margin-bottom: 0.25rem;
+    color: var(--fg);
+    text-align: center;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
 }
