@@ -309,6 +309,17 @@ footer {
     margin: 0 auto;
 }
 
+.subpresentacion_ranking {
+    text-indent: 3.5rem;
+    padding: 0.2rem 0.2rem;
+    border-bottom: 1px solid #222222;
+    background: #222222;
+    transition: background 0.15s;
+    text-align: center;
+    width: 100%;
+    
+}
+
 .cuadrado_criteria {
     padding: 1.3rem 1.5rem;
     border-bottom: 1px solid var#222222;
