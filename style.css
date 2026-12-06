@@ -411,3 +411,49 @@ a {
     letter-spacing: 0.1rem;
     text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
 }
+
+.la_plata_cel {
+    text-indent: 11.25rem;
+    font-family: 'Steelfish', sans-serif;
+    font-size: clamp(1rem, 4vw, 3rem);
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.25rem;
+    color: var(--accent);
+    letter-spacing: 0.1rem;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+}
+
+.la_plata_beige {
+    font-family: 'Steelfish', sans-serif;
+    font-size: clamp(1rem, 4vw, 3rem);
+    font-size: 2rem;
+    display: inline;
+    margin-bottom: 0.25rem;
+    color: var(--accent2);
+    letter-spacing: 0.1rem;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+}
+
+.la_plata_blanco {
+    font-family: 'Steelfish', sans-serif;
+    font-size: clamp(1rem, 4vw, 3rem);
+    font-size: 2rem;
+    display: inline;
+    margin-bottom: 0.25rem;
+    color: var(--fg);
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+}
+
+.cuadrado_presentacion {
+    padding: 1.3rem 1.5rem;
+    border-bottom: 1px solid var#222222;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    background: #222222;
+    transition: background 0.15s;
+    border-radius: 8px;
+    border: 1px solid #444444;
+}
