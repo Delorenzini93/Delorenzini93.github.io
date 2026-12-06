@@ -2,6 +2,7 @@
     <link rel="stylesheet" href="../style.css">
 </head>
 
+<body>
 <section id="sandro">
     <span class="ranking_entry_name" style="font-size: 10rem;">Sandro</span>
 
@@ -20,12 +21,20 @@
     <span class="section-label"> </span>
     <div class="video-grid">
       <img src="../images/sandro1.jpeg">
-      <img src="../images/sandro2.jpeg">
+      <img src="../images/sandro10.jpeg">
       <img src="../images/sandro3.jpeg">
       <img src="../images/sandro4.jpeg">
     </div>
   </section>
 
-  <nav>
-      <a href="index.html">home</a>
-    </nav>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">  
+    <button onclick="randomSandro()">🐱 See a random pic from Sandro!</button>
+    <img id="sandro-random" src="../images/sandro1.jpeg" style="width: 300px; border-radius: 12px;">
+</div>
+
+<nav>
+  <a href="index.html">home</a>
+</nav>
+
+<script src="../functions.js"></script>
+</body>
