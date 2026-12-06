@@ -134,7 +134,7 @@ a.inline {
 .projects {
     display: grid;
     gap: 1px;
-    border: 1px solid var(--rule);
+    border: 5px solid var(--rule);
 }
 
 .project {
@@ -173,7 +173,7 @@ a.inline {
     font-size: 0.72rem;
     font-weight: 500;
     color: var(--fg-muted);
-    border: 1px solid var(--rule);
+    border: 5px solid var(--rule);
     padding: 0.2rem 0.55rem;
     border-radius: 2px;
     white-space: nowrap;
@@ -279,14 +279,14 @@ footer {
 
 .ranking-list {
     font-family: 'Steelfish';
-    font-size: 2rem;;
+    font-size: 1.5rem;
     list-style: none;
     margin-top: 1.5rem;
 }
 
 .ranking-list li::before {
     content: '\2022';
-    color: var(--accent);
+    color: #005454;
     margin-right: 0.6rem;
 }
 
@@ -297,16 +297,19 @@ footer {
 }
 
 .ranking-list a:hover {
-    color: var(--accent);
+    color: #005454;
 }
 
 .presentacion_ranking {
-    padding: 0.2rem 0.2rem;
+    padding: 1rem 3rem;
     border-bottom: 1px solid #222222;
     background: #005454;
     transition: background 0.15s;
     text-align: center;
     margin: 0 auto;
+    border-radius: 8px;
+    border: 1px solid #444444;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
 }
 
 .subpresentacion_ranking {
@@ -317,7 +320,8 @@ footer {
     transition: background 0.15s;
     text-align: center;
     width: 100%;
-    
+    border-radius: 8px;
+    border: 1px solid #444444;
 }
 
 .cuadrado_criteria {
@@ -329,6 +333,8 @@ footer {
     gap: 1rem;
     background: #222222;
     transition: background 0.15s;
+    border-radius: 8px;
+    border: 1px solid #444444;
 }
 
 .cuadrado_ranking {
@@ -340,6 +346,8 @@ footer {
     gap: 1rem;
     background: var(--fg);
     transition: background 0.15s;
+    border-radius: 8px;
+    border: 5px solid #444444;
 }
 
 .ranking_name {
@@ -379,5 +387,27 @@ a {
     margin-bottom: 0.25rem;
     color: var(--fg);
     text-align: center;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+}
+
+.separador_ranking {
+    padding: 0.1rem 0.5rem;
+    border-bottom: 1px solid #222222;
+    background: #005454;
+    transition: background 0.15s;
+    text-align: center;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #005454;
+}
+
+.separador_font {
+    font-family: 'Steelfish', sans-serif;
+    font-size: clamp(1rem, 4vw, 3rem);
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 0.25rem;
+    color: var(--accent2);
+    letter-spacing: 0.1rem;
     text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
 }
