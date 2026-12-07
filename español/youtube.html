@@ -1,32 +1,67 @@
- <head>
-    <link rel="stylesheet" href="../style.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>YouTube — Nico Delorenzini</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <style>
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .pagination button {
+      font-family: 'Steelfish', sans-serif;
+      font-size: 1.2rem;
+      background: #005454;
+      color: var(--fg);
+      border: none;
+      padding: 0.4rem 1.2rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s;
+      text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    }
+
+    .pagination button:hover { background: var(--accent); color: #000; }
+    .pagination button:disabled { background: #333; color: #666; cursor: default; }
+
+    .pagination span {
+      color: var(--fg-muted);
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
+<body>
 
- <section id="youtube">
+  <section id="youtube">
     <span class="section-label">contenido</span>
-    <h2>Canal de YouTube</h2>
-    <p>
-      Videos sobre historia del rock en español, con un estilo de documental.
-      Guitarristas subestimados, discos que el tiempo olvidó, historias que vale la pena contar.
-    </p>
-    <p style="margin-top: 0.8rem;">
-      <a class="inline" href="https://youtube.com/@tu-canal" target="_blank" rel="noopener">Ver canal ↗</a>
-    </p>
-    
-<div class="video-grid">
+    <span class="ranking_entry_name">YouTube</span>
 
-  <iframe src="https://www.youtube.com/embed/FO38aVy7XFE?si=16M4DN5RsAnUbgIt"
-    title="Video 1" allowfullscreen></iframe>
+    <div class="subpresentacion_ranking">
+      <p><a href="index.html"><span class="color_ranking">Inicio</span></a>&nbsp;&nbsp;›&nbsp;&nbsp;YouTube</p>
+    </div>
 
-  <iframe src="https://www.youtube.com/embed/2zR86IUqgrM?si=OJmWNcBPThtakFye"
-    title="Video 2" allowfullscreen></iframe>
+    <br>
 
-  <iframe src="https://www.youtube.com/embed/VtRAXn1oMxs?si=nOWwaS55vVzY195P"
-    title="Video 3" allowfullscreen></iframe>
+    <div class="youtube-grid" id="video-container"></div>
 
-  <iframe src="https://www.youtube.com/embed/R1cYOes1PuM?si=MVug51eLYMqrNFr3"
-    title="Video 4" allowfullscreen></iframe>
-
-</div>
-
+    <div class="pagination">
+      <button id="btn-prev" onclick="cambiarPagina(-1)">◄ Anterior</button>
+      <span id="pagina-info" style="font-family: 'Steelfish', sans-serif; font-size: 2rem;"></span>
+      <button id="btn-next" onclick="cambiarPagina(1)">Siguiente ►</button>
+    </div>
   </section>
+
+  <script src="../functions.js"></script>
+
+</body>
+</html>

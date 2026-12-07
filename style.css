@@ -463,3 +463,35 @@ a {
     border-radius: 8px;
     border: 1px solid #444444;
 }
+
+.video-card {
+    background: #005454;
+    border-radius: 8px;
+    padding: 0.8rem;
+    border: 10px var(--accent2);
+}
+
+.youtube-grid {
+    display: grid;
+    grid-template-columns: repeat 1fr;
+    gap: 20px;
+    margin-top: 24px;
+    border: 10px var(--accent2);
+}
+
+.video-titulo {
+    font-family: 'Steelfish', sans-serif;
+    font-size: 1.5rem;
+    color: var(--fg-muted);
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    letter-spacing: 0.1rem;
+}
+
+.video-fecha {
+    font-family: Helvetica, sans-serif;
+    font-size: 0.9rem;
+    color: var(--accent2);
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    letter-spacing: 0.1rem;
+    margin-top: auto;
+}
