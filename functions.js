@@ -24,10 +24,10 @@ function randomSandro() {
 }
 
 const videos = [
-  { id: "kTJlDX6eNIk", titulo: "Los Rolling Stones", fecha: "4-Dic-2026", descripcion: "descripcion" },
-  { id: "e0e8DZ2VglU", titulo: "", fecha: ""},
-  { id: "44cK4QjGkKM", titulo: "", fecha: ""},
-  { id: "XHDhP1reHMA", titulo: "", fecha: ""},
+  { id: "kTJlDX6eNIk", titulo: "Exile on Main St.: El Caos, las Drogas y el Mejor Disco de los Rolling Stones", fecha: "4-Dec-2026", descripcion: "descripcion" },
+  { id: "e0e8DZ2VglU", titulo: "TOP 10 ÁLBUMES DE GLAM METAL DE LOS 80s | Los mejores del Sunset Strip", fecha: "21-Oct-2026"},
+  { id: "44cK4QjGkKM", titulo: "KID A: el disco que Radiohead NO tenía que hacer (y por qué CAMBIO el rock PARA SIEMPRE)", fecha: "12-Oct-2026"},
+  { id: "XHDhP1reHMA", titulo: "🎸Los 10 Guitarristas de los 70 Que Nadie Menciona (y Deberían)", fecha: "8-Oct-2026"},
   { id: "wmyIBxG3eUg", titulo: "", fecha: ""},
   { id: "wQYDw6-bgLc", titulo: "", fecha: ""},
   { id: "2Dk7UsW3Ca4", titulo: "", fecha: ""},
