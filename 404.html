@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>404 — Nico Delorenzini</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <style>
+    .error-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 80vh;
+      gap: 1.5rem;
+    }
+
+    .error-code {
+      font-family: 'Steelfish', sans-serif;
+      font-size: 8rem;
+      color: var(--accent);
+      line-height: 1;
+      text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+    }
+
+    .error-msg {
+      font-family: 'Steelfish', sans-serif;
+      font-size: 2rem;
+      color: var(--fg-muted);
+    }
+
+    .error-img {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .error-link {
+      font-family: 'Steelfish', sans-serif;
+      font-size: 1.2rem;
+      color: var(--accent2);
+      text-decoration: none;
+      border: 1px solid var(--accent2);
+      padding: 0.4rem 1.5rem;
+      border-radius: 6px;
+      transition: background 0.15s;
+    }
+
+    .error-link:hover {
+      background: var(--accent2);
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="error-container">
+    <span class="error-code">ERROR 404</span>
+    <span class="error-msg">Sandro ate this page.</span>
+    <span class="error-msg">(Sandro se comió esta página)</span>
+    <img class="error-img" src="images/sandro1.jpeg" alt="Sandro">
+
+    <div style="display: flex; justify-content: center; margin-top: 2rem;">
+    <button onclick="window.location.href='index.html'"
+    style="font-family: 'Steelfish', sans-serif; font-size: 1.5rem; background: #005454; color: var(--fg); border: none; padding: 0.4rem 1.2rem; border-radius: 6px; cursor: pointer; transition: background 0.15s; text-shadow: 3px 3px 6px rgba(0,0,0,0.5);">
+    ← Back to Home
+</button>
+
+</body>
+</html>
