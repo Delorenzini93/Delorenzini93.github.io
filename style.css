@@ -227,6 +227,14 @@ footer {
 }
 
 /* ---- VIDEO GRID ---- */
+
+.video-grid-xnerv {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 24px;
+}
+
 .video-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
