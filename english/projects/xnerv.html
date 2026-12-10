@@ -1,0 +1,95 @@
+<head>
+    <link rel="stylesheet" href="../../../style.css">
+</head>
+
+<section id="san-sebastian">
+    <span class="ranking_entry_name" style="font-size: 6.19rem;">XNERV</span>
+    <div class="subpresentacion_ranking">
+        <p><a href="../index.html"><span class="color_ranking">Home</span></a><a href="projects.html"><span class="color_ranking">&nbsp;&nbsp;›&nbsp;&nbsp;Projects</span></a>&nbsp;&nbsp;›&nbsp;&nbsp;XNERV</p>
+    </div>
+    <div class="presentacion_ranking">
+        <p>
+        XNERV is an audiovisual experience that generates a unique three-voice synthesizer based on your perceptual profile. Through a two-stage onboarding process — image description and binary questions — the app maps your responses to frequency ranges and timbres, building a generative soundscape that is different for every user.
+        </p>
+    </div>
+    
+    <br>
+
+<div class="cuadrado_ranking">
+<div style="align-items: start; width: 100%;">
+    <div>
+        <div class="separador_ranking" style="border: 5px solid #333333; box-shadow: 5px 5px 15px rgba(0,0,0,0.5)"><span class="separador_font">HOW IT WORKS</span></div>
+        <br>
+        <p><span class="color_disco">
+            <span class="ranking-list" style="color:#005454;  font-size: 1.8rem; font-weight: bold;">STAGE 1 — IMAGE DESCRIPTION:</span>
+            <br>
+            The user describes three images in their own words. The number of words determines the timbre assigned to each of the three synthesis voices: Noise, Sine, Square, or Saw.
+            <br><br>
+            <span class="ranking-list" style="color:#005454;  font-size: 1.8rem; font-weight: bold;">STAGE 2 — BINARY QUESTIONS:</span>
+            <br>
+            Six binary questions map to frequency bands across the audible spectrum (20Hz–20kHz). Each answer assigns a random value within a specific range, defining the minimum and maximum frequencies for each voice.
+            The result is a three-voice generative synthesizer unique to each session.
+            <br></span></p>
+            <!--imagenes-->
+            <br>
+            <div class="separador_ranking" style="border: 5px solid #333333; box-shadow: 5px 5px 15px rgba(0,0,0,0.5)"><span class="separador_font">TECH STACK</span></div>
+            <br>
+            <p><span class="color_disco">
+                <span class="ranking-list" style="color:#005454;  font-size: 1.8rem; font-weight: bold;">PYTHON:</span>
+                — onboarding logic, user profile processing, app architecture
+                <br>
+                <span class="ranking-list" style="color:#005454;  font-size: 1.8rem; font-weight: bold;">SUPERCOLLIDER:</span>
+                 — real-time audio synthesis engine
+                <br>
+                <span class="ranking-list" style="color:#005454;  font-size: 1.8rem; font-weight: bold;">OSC (OPEN SOUND CONTROL):</span>
+                — communication bridge between Python and SuperCollider (port 57120)
+                <br>
+                <span class="ranking-list" style="color:#005454;  font-size: 1.8rem; font-weight: bold;">PYGAME:</span>
+                — visual interface and main screen rendering
+                <br><br>
+                <span class="ranking-list" style="color:#005454;  font-size: 1.8rem; font-weight: bold;">ARCHITECTURE:</span>
+                <br>
+                xnerv/<br>
+                ├── onboarding.py &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp # Stages 1 and 2<br>
+                ├── main_screen.py &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp       # Main interface<br>
+                ├── database.py &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp          # User profile storage<br>
+                ├── audio_bridge.py &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp      # OSC → SuperCollider connection<br>
+                ├── background_engine.py &nbsp # Visual background layer<br>
+                ├── text_engine.py &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp       # Text rendering<br>
+                ├── sphere_engine.py &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp     # Sphere visual element<br>
+                ├── ui.py &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp                # UI components<br>
+                └── fade.py  &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp             # Transition effects<br>
+                <br>
+                <span class="ranking-list" style="color:#005454;  font-size: 1.8rem; font-weight: bold;">STATUS:</span>
+                <br>
+                Active development. Core onboarding and synthesis engine complete.
+            </span></p>
+            
+        </div>
+    </div>
+</div>
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="display: flex; justify-content: center; margin-top: 2rem;">
+    <button onclick="document.getElementById('san-sebastian').scrollIntoView({behavior: 'smooth'})"
+    style="font-family: 'Steelfish', sans-serif; font-size: 1.5rem; background: #005454; color: var(--fg); border: 3px solid #e8e4dc; padding: 0.4rem 1.2rem; border-radius: 6px; cursor: pointer; transition: background 0.15s; text-shadow: 3px 3px 6px rgba(0,0,0,0.5);">
+        ▲ Go Up
+    </button>
+</div>
+  
+ 
