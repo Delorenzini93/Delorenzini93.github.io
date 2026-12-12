@@ -502,3 +502,15 @@ a {
     letter-spacing: 0.1rem;
     margin-top: auto;
 }
+
+.brujas_entry {
+    font-family: 'Steelfish', sans-serif;
+    font-size: clamp(2rem, 9vw, 3.5rem);
+    text-indent: -9.5rem;
+    display: block;
+    white-space: nowrap;
+    margin-bottom: 0.25rem;
+    color: var(--fg);
+    text-align: center;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+}
