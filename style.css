@@ -295,6 +295,10 @@ footer {
     transition: opacity 0.3s ease;
 }
 
+#pedals-texto {
+    transition: opacity 0.3s ease;
+}
+
 #sandro img {
     width: 300px;
     height: 300px;

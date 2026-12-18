@@ -23,28 +23,32 @@ function randomSandro() {
     }, 300);
 }
 
-const fotosPedals = [
-    "../../../images/pedal-auto.jpeg",
-    "../../../images/pedal-danelectro.jpeg",
-    "../../../images/pedal-delay.jpeg",
-    "../../../images/pedal-dyna.jpeg",
-    "../../../images/pedal-factory.jpeg",
-    "../../../images/pedal-fuente.jpeg",
-    "../../../images/pedal-fuzz.jpeg",
-    "../../../images/pedal-noiser.jpeg",
-    "../../../images/pedal-octave.jpeg",
-    "../../../images/pedal-phaser.jpeg",
-    "../../../images/pedal-whammy.jpeg",
+const pedals = [
+    { foto: "../../../images/pedal-auto.jpeg", texto: "Auto-wah Synth" },
+    { foto: "../../../images/pedal-danelectro.jpeg", texto: "Danelectro Free Speech" },
+    { foto: "../../../images/pedal-delay.jpeg", texto: "Tape Delay" },
+    { foto: "../../../images/pedal-dyna.jpeg", texto: "MXR Dyna Comp" },
+    { foto: "../../../images/pedal-factory.jpeg", texto: "ZVEX Fuzz Factory" },
+    { foto: "../../../images/pedal-fuente.jpeg", texto: "9v Power Brick" },
+    { foto: "../../../images/pedal-fuzz.jpeg", texto: "Fuzz/Distortion" },
+    { foto: "../../../images/pedal-noiser.jpeg", texto: "Noise Generator" },
+    { foto: "../../../images/pedal-octave.jpeg", texto: "MXR Bass Octave Deluxe" },
+    { foto: "../../../images/pedal-phaser.jpeg", texto: "MXR EVH Phase 90" },
+    { foto: "../../../images/pedal-whammy.jpeg", texto: "Digitech Whammy V4" },
 ];
-let indicePedals = 0;
+let indicePedals = 1;
 
 function nextPedal() {
     const img = document.getElementById("pedals-random");
+    const texto = document.getElementById("pedals-texto");
     img.style.opacity = 0;
+    texto.style.opacity = 0;
     setTimeout(() => {
-        img.src = fotosPedals[indicePedals];
+        img.src = pedals[indicePedals].foto;
+        texto.textContent = pedals[indicePedals].texto;
         img.style.opacity = 1;
-        indicePedals = (indicePedals + 1) % fotosPedals.length;
+        texto.style.opacity = 1;
+        indicePedals = (indicePedals + 1) % pedals.length;
     }, 300);
 }
 
