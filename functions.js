@@ -23,6 +23,31 @@ function randomSandro() {
     }, 300);
 }
 
+const fotosPedals = [
+    "../../../images/pedal-auto.jpeg",
+    "../../../images/pedal-danelectro.jpeg",
+    "../../../images/pedal-delay.jpeg",
+    "../../../images/pedal-dyna.jpeg",
+    "../../../images/pedal-factory.jpeg",
+    "../../../images/pedal-fuente.jpeg",
+    "../../../images/pedal-fuzz.jpeg",
+    "../../../images/pedal-noiser.jpeg",
+    "../../../images/pedal-octave.jpeg",
+    "../../../images/pedal-phaser.jpeg",
+    "../../../images/pedal-whammy.jpeg",
+];
+let indicePedals = 0;
+
+function nextPedal() {
+    const img = document.getElementById("pedals-random");
+    img.style.opacity = 0;
+    setTimeout(() => {
+        img.src = fotosPedals[indicePedals];
+        img.style.opacity = 1;
+        indicePedals = (indicePedals + 1) % fotosPedals.length;
+    }, 300);
+}
+
 const videos = [
   { id: "kTJlDX6eNIk", titulo: "Exile on Main St.: El Caos, las Drogas y el Mejor Disco de los Rolling Stones", fecha: "4-Dec-2026", descripcion: "descripcion" },
   { id: "e0e8DZ2VglU", titulo: "TOP 10 ÁLBUMES DE GLAM METAL DE LOS 80s | Los mejores del Sunset Strip", fecha: "21-Oct-2026"},

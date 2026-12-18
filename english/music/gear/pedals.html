@@ -1,0 +1,41 @@
+<head>
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="stylesheet" href="../../../style.css">
+</head>
+
+<body>
+<section id="pedals">
+  <span class="ranking_entry_name" style="font-size: 10rem;">Pedals & Amps</span>
+  <div class="subpresentacion_ranking">
+    <p><a href="../../index.html"><span class="color_ranking">Home</span></a><a href="../music.html"><span class="color_ranking">&nbsp;&nbsp;›&nbsp;&nbsp;Music</span></a>&nbsp;&nbsp;›&nbsp;&nbsp;Pedals & Amps</p>
+  </div>
+  <div class="presentacion_ranking">
+    <p>
+      Guitar pedals, amps and recording gear I collected over the years.
+      <br>
+    </p>
+  </div>
+  
+  <br>
+  
+    <div class="cuadrado_ranking">
+        <div style="align-items: start; width: 100%;">
+            <div class="separador_ranking" style="border: 5px solid #333333; box-shadow: 5px 5px 15px rgba(0,0,0,0.5)"><span class="separador_font">GUITAR PEDALS</span></div>
+            <br>
+            
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">  
+            <button onclick="nextPedal()">Click to scroll pedals!</button>
+            <img id="pedals-random" src="fotosPedals" style="width: 500px; height: 600px; border-radius: 12px;">
+            </div>
+        </div>    
+    </div> 
+
+    <div style="display: flex; justify-content: center; margin-top: 2rem;">
+    <button onclick="document.getElementById('pedals').scrollIntoView({behavior: 'smooth'})"
+    style="font-family: 'Steelfish', sans-serif; font-size: 1.5rem; background: #005454; color: var(--fg); border: 3px solid #e8e4dc; padding: 0.4rem 1.2rem; border-radius: 6px; cursor: pointer; transition: background 0.15s; text-shadow: 3px 3px 6px rgba(0,0,0,0.5);">
+        ▲ Go Up
+    </button>
+</div>
+
+<script src="../../../functions.js"></script>
+</body>
